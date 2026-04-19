@@ -1,0 +1,39 @@
+name: flutter_places_sdk
+description: >-
+  Flutter plugin wrapping the native Google Places SDK (iOS & Android) with
+  support for Places API (New). Works with API keys restricted by bundle ID /
+  SHA-1 fingerprint.
+version: 0.1.0
+homepage: https://github.com/Barba2k2/flutter_places_sdk
+repository: https://github.com/Barba2k2/flutter_places_sdk
+issue_tracker: https://github.com/Barba2k2/flutter_places_sdk/issues
+
+environment:
+  sdk: ^3.6.0
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  plugin_platform_interface: ^2.1.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: dev.flutter_places_sdk.flutter_places_sdk
+        pluginClass: FlutterPlacesSdkPlugin
+      ios:
+        pluginClass: FlutterPlacesSdkPlugin
+
+topics:
+  - google
+  - places
+  - maps
+  - autocomplete
+  - location

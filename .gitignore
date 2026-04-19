@@ -1,0 +1,23 @@
+.DS_Store
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+pubspec.lock
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# iOS
+ios/.symlinks/
+ios/Pods/
+ios/.generated/
+.build/
+
+# Android
+android/.gradle/
+android/local.properties
+android/**/build/
